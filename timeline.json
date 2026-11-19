@@ -442,6 +442,14 @@
     },
 
     {
+        "title": "Foxglove 3",
+        "subtitle": "Visualization Engineer",
+        "href": "https://foxglove.dev/blog/introducing-3d-maps-in-foxglove",
+        "src": "progames/foxglove_3d_maps.jpeg",
+        "category": "product",
+        "subgroup": "startups-2"
+    },
+    {
         "title": "Earthformer @ AIM",
         "subtitle": "Principal Simulation Engineer",
         "href": "https://aim.vision/",
@@ -833,10 +841,26 @@
     },
 
     {
+        "href": "https://leweyg.github.io/jclassicrpg/",
+        "src": "progames/spiral-grid-intro-concept-2.jpg",
+        "title": "Spiral Grid RPG",
+        "subtitle": "[web/mobile]",
+        "category": "personal",
+        "subgroup": "interactive-passive"
+    },
+    {
         "href": "https://leweyg.github.io/lewcid_editor/examples/webxr_vr_handinput_scrolling.html",
         "src": "progames/hands_xr_scrolling.jpg",
         "title": "Hand Gestures for 3D Scrolling",
         "subtitle": "[web/xr]",
+        "category": "personal",
+        "subgroup": "interactive-passive"
+    },
+    {
+        "href": "https://leweyg.github.io/three_js_editor_small/",
+        "src": "progames/three_js_editor_small.png",
+        "title": "3d editor in 20mb",
+        "subtitle": "[web/mobile]",
         "category": "personal",
         "subgroup": "interactive-passive"
     },
@@ -847,6 +871,14 @@
         "subtitle": "[web/mobile]",
         "category": "personal",
         "subgroup": "interactive-passive"
+    },
+    {
+        "href": "https://leweyg.github.io/kiki_nano_bot_web/",
+        "src": "progames/kiki_level4_m.png",
+        "title": "Kiki the Nano Bot",
+        "subtitle": "[web/mobile]",
+        "category": "personal",
+        "subgroup": "interactive-active"
     },
     {
         "href": "https://leweyg.github.io/heroine_dawn/",
@@ -914,6 +946,14 @@
         "subgroup": "video-article"
     },
 
+    {
+        "href": "https://leweyg.github.io/spiritual_objectivism/#story",
+        "src": "progames/spiral_grid_elmara_storyboard_1_3.jpg",
+        "title": "Spiral Grid: Equinox",
+        "subtitle": "[visual-story]",
+        "category": "personal",
+        "subgroup": "article-images"
+    },
     {
         "href": "https://leweyg.github.io/peterg/",
         "src": "progames/peter_geselowitz_self_portrait_sm.jpg",
@@ -1069,6 +1109,14 @@
         "subtitle": "by Peter Geselowitz",
         "category": "personal",
         "subgroup": "sculpture"
+    },
+    {
+        "href": "https://leweyg.github.io/spiritual_objectivism/",
+        "src": "progames/spiritual_objectivist_temple_v0.6.jpg",
+        "title": "Spiritual Objectivism",
+        "subtitle": "[philosophy]",
+        "category": "personal",
+        "subgroup": "spirituality"
     },
     {
         "plain_text": "Energy Work Experiences",
