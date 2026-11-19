@@ -208,9 +208,7 @@
     {
         "title": "Personal Website",
         "subtitle": "Est. 2001",
-        "href": "aboutme.html",
-        "photo_credit_link": "https://www.youtube.com/watch?v=cPQum_be9wk&t=56s",
-        "photo_credit": "video credit: Lucasfilm",
+        "href": "https://www.youtube.com/watch?v=cPQum_be9wk&t=56s",
         "src_OTHER": "leweyg_profile_pic.jpg",
         "src_OTHER2":"progames/tesla_always_rainbows.jpg",
         "src":"progames/leweyg_ilm_seurat_interview.jpg",
