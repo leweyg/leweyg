@@ -287,6 +287,7 @@ function filterCells(allCells) {
 }
 
 function updateCells() {
+    console.log("Reading timeline.json...");
     var allCells = JSON.parse( fs.readFileSync(input_timeline) );
     var cells = filterCells(allCells);
     var groups = groupByCallback(cells, (a) => a.category);
@@ -359,12 +360,14 @@ function updateCells() {
     }
 
     var tempPath = "tmp_about_me.html"
+    console.log("Writing temp..." + tempPath);
     fs.writeFileSync(tempPath, lines);
 
     var wholeTemplate = "" + fs.readFileSync(input_template);
     var wholeCore = "" + fs.readFileSync(tempPath);
     var replaceMarker = "<!--INSERT_PROFOLIO_HERE-->";
     var wholeFinal = wholeTemplate.replace(replaceMarker, wholeCore);
+    console.log("Writing temp..." + output_path);
     fs.writeFileSync(output_path, wholeFinal);
 }
 

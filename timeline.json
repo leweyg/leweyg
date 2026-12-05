@@ -218,8 +218,17 @@
     {
         "href": "https://leweyg.github.io/temple_world/",
         "src": "progames/temple_world_v0.2.jpg",
-        "title": "Temple World",
+        "title": "Temple World Preview",
         "subtitle": "[web]",
+        "category": "team",
+        "subgroup": "keyart"
+    },
+
+    {
+        "href": "https://leweyg.github.io/jclassicrpg/",
+        "src": "progames/spiral-grid-intro-concept-2.jpg",
+        "title": "Spiral Grid RPG",
+        "subtitle": "[web/mobile]",
         "category": "team",
         "subgroup": "keyart"
     },
@@ -230,21 +239,13 @@
         "subtitle": "[visual-story]",
         "category": "team",
         "subgroup": "keyart",
-        "hide": true
+        "hide": false
     },
     {
         "href": "https://leweyg.github.io/spiritual_objectivism/",
         "src": "progames/spiritual_objectivist_temple_v0.6.jpg",
         "title": "Spiritual Objectivism",
         "subtitle": "[philosophy]",
-        "category": "team",
-        "subgroup": "keyart"
-    },
-    {
-        "href": "https://leweyg.github.io/jclassicrpg/",
-        "src": "progames/spiral-grid-intro-concept-2.jpg",
-        "title": "Spiral Grid RPG",
-        "subtitle": "[web/mobile]",
         "category": "team",
         "subgroup": "keyart"
     },
@@ -877,6 +878,22 @@
         "subtitle": "[web/mobile]",
         "category": "personal",
         "subgroup": "interactive-passive"
+    },
+    {
+        "href": "https://leweyg.github.io/temple_world/",
+        "src": "progames/temple_world_v0.2.jpg",
+        "title": "Temple World",
+        "subtitle": "[web]",
+        "category": "personal",
+        "subgroup": "interactive-active"
+    },
+    {
+        "href": "https://leweyg.github.io/OpenDE-Web/",
+        "src": "progames/opende_training_sm.jpg",
+        "title": "OpenDeusEx",
+        "subtitle": "[web/mobile]",
+        "category": "personal",
+        "subgroup": "interactive-active"
     },
     {
         "href": "https://leweyg.github.io/kiki_nano_bot_web/",
