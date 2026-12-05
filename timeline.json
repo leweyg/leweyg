@@ -216,10 +216,10 @@
         "subgroup": "keyart"
     },
     {
-        "href": "https://leweyg.github.io/spiritual_objectivism/",
-        "src": "progames/spiritual_objectivist_temple_v0.6.jpg",
-        "title": "Spiritual Objectivism",
-        "subtitle": "[philosophy]",
+        "href": "https://leweyg.github.io/temple_world/",
+        "src": "progames/temple_world_v0.2.jpg",
+        "title": "Temple World",
+        "subtitle": "[web]",
         "category": "team",
         "subgroup": "keyart"
     },
@@ -231,6 +231,14 @@
         "category": "team",
         "subgroup": "keyart",
         "hide": true
+    },
+    {
+        "href": "https://leweyg.github.io/spiritual_objectivism/",
+        "src": "progames/spiritual_objectivist_temple_v0.6.jpg",
+        "title": "Spiritual Objectivism",
+        "subtitle": "[philosophy]",
+        "category": "team",
+        "subgroup": "keyart"
     },
     {
         "href": "https://leweyg.github.io/jclassicrpg/",
@@ -276,14 +284,6 @@
         "href": "https://leweyg.github.io/carnival/carnival/",
         "src": "progames/carnival_intro.jpg",
         "title": "Car-nival Games (for Tesla Browser)",
-        "subtitle": "[web]",
-        "category": "team",
-        "subgroup": "keyart"
-    },
-    {
-        "href": "https://leweyg.github.io/temple_world/",
-        "src": "progames/temple_world_preview_sm.jpg",
-        "title": "Temple World (in-dev)",
         "subtitle": "[web]",
         "category": "team",
         "subgroup": "keyart"
